@@ -14,7 +14,7 @@ Product engineer based in the London area, UK. Working across UX and development
 ![PixiJS](https://img.shields.io/badge/PixiJS-BF185E?style=flat-square)
 ![Phaser](https://img.shields.io/badge/Phaser-5742A6?style=flat-square)
 
-Sometimes I build web games too.
+Sometimes building web games too.
 
 | [![Antigravity racer](https://github.com/sebsowter/sebsowter/assets/7384630/a5c075e9-68df-41e4-89c8-e791a7ed0271)](https://sebsowter.github.io/antigravity/) | [![Pinball](https://github.com/sebsowter/sebsowter/assets/7384630/ee843d65-cbf9-4450-886d-e70cba1bd528)](https://calabi.itch.io/1-bit-pinball) |
 | :- | :- |
