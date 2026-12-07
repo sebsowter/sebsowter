@@ -1,4 +1,4 @@
-Product engineer based in the London area, UK. Working across UX and development with TypeScript and React, from designing and building new products to improving existing ones.
+Product engineer based in the London area, UK. Working across UX and full-stack development with TypeScript and React. Designing and building new products and improving existing ones.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-235A97?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=F7DF1E&color=F7DF1E)
