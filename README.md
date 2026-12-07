@@ -1,7 +1,7 @@
 Product engineer based in the London area, UK. Working across UX and full-stack development with TypeScript and React. Designing and building new products and improving existing ones.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-235A97?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=F7DF1E&color=F7DF1E)
+![JavaScript](https://img.shields.io/badge/JavaScript-705B00?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
@@ -10,6 +10,8 @@ Product engineer based in the London area, UK. Working across UX and full-stack 
 ![Express.js](https://img.shields.io/badge/Express.js-24292E?style=flat-square&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=FFD43B)
 ![Firebase](https://img.shields.io/badge/Firebase-B34200?style=flat-square&logo=firebase&logoColor=white)
+![Google Cloud (GCP)](https://img.shields.io/badge/Google%20Cloud-1967D2?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Three.js](https://img.shields.io/badge/Three.js-24292E?style=flat-square&logo=threedotjs&logoColor=white)
 ![PixiJS](https://img.shields.io/badge/PixiJS-BF185E?style=flat-square)
 ![Phaser](https://img.shields.io/badge/Phaser-5742A6?style=flat-square)
